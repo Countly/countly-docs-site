@@ -145,6 +145,10 @@ const config = {
         indexBlog: false,
       },
     ],
+    [
+      require.resolve('./plugins/llms-txt'),
+      {editUrl: 'https://github.com/Countly/countly-docs-site/blob/main/'},
+    ],
   ],
 };
 
